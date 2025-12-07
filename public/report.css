@@ -1,0 +1,28 @@
+input {
+    margin: 0.5rem;
+}
+
+textarea {
+    margin: 0.5rem;
+}
+
+* {
+    padding: 0.2rem;
+}
+
+#nav {
+    background-color: #1a356e;
+    margin: 1rem;
+    border-radius: 1rem;
+}
+
+.navbar-nav a {
+    color: white;
+
+}
+
+.inp {
+    background-color: #f5f5f5;
+    margin: 0.2rem;
+    border-radius: 1rem;
+}

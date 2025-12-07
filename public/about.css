@@ -1,0 +1,26 @@
+.bg {
+    margin: 0.8rem;
+    background-color: #cff0ff;
+    border: 2px solid #c3ebff;
+    border-radius: 1rem;
+    color: #263238;
+}
+
+.bg p {
+    color: #263238;
+}
+
+* {
+    padding: 0.5rem;
+}
+
+#nav {
+    background-color: #1a356e;
+    margin: 1rem;
+    border-radius: 1rem;
+}
+
+.navbar-nav a {
+    color: white;
+
+}
